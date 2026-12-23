@@ -20,6 +20,8 @@ Every metric, its pillar, its source and what it takes to connect it are listed 
 | `collectors/` | Scripts that pull counts from APIs into `snapshots/`. Python standard library only. | code |
 | `snapshots/` | Pulled counts. Dates and totals only: no names, emails or message text. | collectors, connectors |
 | `records/` | Hand-kept lists: milestones, events, partners, notable mentions, monthly audience counts | pull requests |
+| `records/movement.json` | Organisations in the wider, unbranded movement (Current AI, AI Potluck, the Swiss co-op, the Foundation) and the capital behind them. Not read by `build.py` yet. | pull requests |
+| `report/` | Year-in-review drafts, one Markdown file per year. Drafts until someone says publish. | hand |
 | `build.py` | Builds `data/progress.json` from all of the above | code |
 | `data/progress.json` | The one file every site renders | `build.py` only |
 | `react/` | `Progress.tsx` and `progress.css`, framework-neutral static React | code |

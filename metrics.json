@@ -168,9 +168,9 @@
    "key": "events",
    "pillar": "movement",
    "metric": "Events and attendees",
-   "status": "Not connected",
+   "status": "Partial",
    "source": "records/events.json",
-   "have": "Nothing yet.",
+   "have": "2026 events from the publicai.network events table and AI Potluck's launch. Attendee counts missing.",
    "next": "Fill records/events.json: date, name, city, format, attendees."
   },
   {
@@ -235,6 +235,15 @@
    "source": "dialogue.publicai.ch",
    "have": "The site could not be reached from this session. Meeting notes from 27 Apr 2026 say the Swiss dialogue survey was paused and would be restructured, with CIP taking ownership.",
    "next": "Export submissions by date from the dialogue backend (forpublicai/swiss-national-ai-dialogue)."
+  },
+  {
+   "key": "movement_capital",
+   "pillar": "movement",
+   "metric": "Capital in the wider movement",
+   "status": "Partial",
+   "source": "records/movement.json",
+   "have": "Current AI's public launch pledge. Other organisations listed without amounts.",
+   "next": "Confirm which figures to show and count each organisation's capital once. build.py does not read this file yet."
   },
   {
    "key": "news_mentions",

@@ -1,0 +1,42 @@
+{
+ "about": "Organisations we count as part of the wider, unbranded public AI movement, beyond the Public AI brand: who they are, how they connect to Public AI, and the capital behind them. relation is one of spun-out, absorbed-team, co-op, foundation, partner. capital is in USD unless currency says otherwise; kind is pledged, raised or spent. Only public amounts. Count capital once: a program run by an organisation listed here carries no capital of its own.",
+ "rows": [
+  {
+   "name": "Current AI",
+   "url": "https://currentai.org",
+   "relation": "absorbed-team",
+   "since": "2025-02-10",
+   "note": "Public interest AI partnership launched at the Paris AI Action Summit. In 2026 it took on most of Public AI's product team to build AI Potluck, so Public AI's own product work slowed while the same people kept building public AI there.",
+   "capital": {"amount": 400000000, "currency": "USD", "kind": "pledged", "as_of": "2025-02-10", "source": "https://techcrunch.com/2025/02/10/google-backed-public-interest-ai-partnership-launches-with-400m-pledged-for-open-ecosystem-building/"},
+   "confirm": "Which capital figure to use for 2026: the 2025 launch pledge, committed or received, and whether to show it at all."
+  },
+  {
+   "name": "AI Potluck",
+   "url": "https://www.aipotluck.org/",
+   "relation": "absorbed-team",
+   "since": "2026-10-27",
+   "parent": "Current AI",
+   "note": "Current AI's open, shared stack for public-interest AI. Launched at MozFest on 27 Oct 2026. Alpha, its chat, runs Apertus 1.5 and went open source in Dec 2026. The Gap Map scores open-source AI products (522 in the Dec 2026 release notes, over 600 by another count in Oct 2026).",
+   "capital": null,
+   "confirm": "Product metrics we can show beside the utility's: Alpha users and messages, Gap Map products, contributors."
+  },
+  {
+   "name": "Public AI Switzerland",
+   "url": "https://publicai.ch",
+   "relation": "co-op",
+   "since": "2026-02-27",
+   "note": "Swiss cooperative that distributes public models, starting with Apertus. Its members are also its customers.",
+   "capital": null,
+   "confirm": "Public capital figure, once the board has approved what goes on publicai.ch/plan."
+  },
+  {
+   "name": "Public AI Foundation",
+   "url": null,
+   "relation": "foundation",
+   "since": null,
+   "note": "New foundation for the Public AI movement, formed in 2026.",
+   "capital": null,
+   "confirm": "Founding date, public name and whether it can be listed yet."
+  }
+ ]
+}

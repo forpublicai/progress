@@ -1,4 +1,40 @@
 {
  "about": "Events Public AI ran or co-ran. format is in-person, online or hybrid. attendees is a count, never names.",
- "rows": []
+ "rows": [
+  {
+   "date": "2026-02-17",
+   "name": "AI Commons House at Khoj Studios, India AI Impact Summit week",
+   "city": "New Delhi",
+   "format": "in-person",
+   "attendees": null
+  },
+  {
+   "date": "2026-02-21",
+   "name": "Karaoke Night during the India AI Impact Summit",
+   "city": "New Delhi",
+   "format": "in-person",
+   "attendees": null
+  },
+  {
+   "date": "2026-02-27",
+   "name": "Public AI Switzerland founding event",
+   "city": "Zürich",
+   "format": "in-person",
+   "attendees": null
+  },
+  {
+   "date": "2026-10-27",
+   "name": "AI Potluck launch at MozFest (Current AI)",
+   "city": "Barcelona",
+   "format": "in-person",
+   "attendees": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "Public AI Student Leaders information webinar",
+   "city": null,
+   "format": "online",
+   "attendees": null
+  }
+ ]
 }

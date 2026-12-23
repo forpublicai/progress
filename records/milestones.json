@@ -1,6 +1,47 @@
 {
  "about": "Dated milestones for the timeline: launches, grants, agreements, new countries. Add entries by pull request. type is one of launch, funding, partnership, policy, community, other. Keep amounts only if they are public.",
  "rows": [
-  {"date": "2025-09-02", "type": "launch", "title": "Public AI Inference Utility launches with Apertus", "url": "https://publicai.co"}
+  {
+   "date": "2025-09-02",
+   "type": "launch",
+   "title": "Public AI Inference Utility launches with Apertus",
+   "url": "https://publicai.co"
+  },
+  {
+   "date": "2026-02-27",
+   "type": "community",
+   "title": "Public AI Switzerland founded as a cooperative, Zürich",
+   "url": "https://publicai.ch"
+  },
+  {
+   "date": "2026-10-08",
+   "type": "partnership",
+   "title": "Jülich Supercomputing Centre serving Apertus 1.5-70B, a second Apertus provider",
+   "url": "https://publicai.co"
+  },
+  {
+   "date": "2026-10-27",
+   "type": "launch",
+   "title": "AI Potluck and its Alpha chat launch at MozFest, Barcelona (Current AI)",
+   "url": "https://www.aipotluck.org/"
+  },
+  {
+   "date": "2026-11-19",
+   "type": "community",
+   "title": "Public AI Student Chapters leadership program opens, with the Aspen Institute",
+   "url": "https://publicai.network"
+  },
+  {
+   "date": "2026-12-15",
+   "type": "launch",
+   "title": "Alpha goes open source and runs on Apertus 1.5 (AI Potluck)",
+   "url": "https://www.aipotluck.org/updates"
+  },
+  {
+   "date": "2026-12-17",
+   "type": "policy",
+   "title": "Public AI Policy Fellowship launches, first cohort Feb to Aug 2027",
+   "url": "https://publicai.network/policy-fellowship/"
+  }
  ]
 }
