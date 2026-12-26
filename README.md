@@ -19,6 +19,7 @@ Every metric, its pillar, its source and what it takes to connect it are listed 
 | `metrics.json` | Pillars, toplines and every metric with its status and next step | hand |
 | `collectors/` | Scripts that pull counts from APIs into `snapshots/`. Python standard library only. | code |
 | `snapshots/` | Pulled counts. Dates and totals only: no names, emails or message text. | collectors, connectors |
+| `snapshots/awesome_open_llms.json` | Parsed copy of Rio Yokota's [awesome-open-llms](https://github.com/rioyokotalab/awesome-open-llms) survey (CC0), the source for most model and compute rows in `records/projects.json`. | parser |
 | `records/` | Hand-kept lists: milestones, events, partners, notable mentions, monthly audience counts | pull requests |
 | `records/projects.json` | Every project in the movement that is explicitly public AI, branded or not, by pillar and layer, with publicly described funding and its source. Not read by `build.py` yet. | pull requests |
 | `report/` | Year-in-review drafts, one Markdown file per year. Drafts until someone says publish. | hand |
@@ -39,6 +40,7 @@ python3 collectors/idea_trends.py --api --until 2026-11-16 --out snapshots/idea_
 python3 collectors/idea_hansard.py --out snapshots/idea_hansard.json
 python3 collectors/idea_substack.py --out snapshots/idea_substack.json
 python3 collectors/idea_gdelt.py --until 2026-11-16 --out snapshots/idea_gdelt.json        # slow; refused from shared cloud IPs
+python3 collectors/awesome_open_llms.py ../awesome-open-llms/README.md snapshots/awesome_open_llms.json $(git -C ../awesome-open-llms rev-parse HEAD)
 python3 build.py --as-of 2026-11-16
 npm install && npm run static   # rebuilds static/dist/ for publicai.network
 ```
