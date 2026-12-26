@@ -6,9 +6,14 @@
    "url": "https://currentai.org",
    "relation": "absorbed-team",
    "since": "2025-02-10",
-   "note": "Public interest AI partnership launched at the Paris AI Action Summit. In 2026 it took on most of Public AI's product team to build AI Potluck, so Public AI's own product work slowed while the same people kept building public AI there.",
-   "capital": {"amount": 400000000, "currency": "USD", "kind": "pledged", "as_of": "2025-02-10", "source": "https://techcrunch.com/2025/02/10/google-backed-public-interest-ai-partnership-launches-with-400m-pledged-for-open-ecosystem-building/"},
-   "confirm": "Which capital figure to use for 2026: the 2025 launch pledge, committed or received, and whether to show it at all."
+   "note": "Public interest AI partnership launched at the Paris AI Action Summit. In 2026 it took on most of Public AI's product team to build AI Potluck, so Public AI's own product work slowed while the same people kept building public AI there. We show only the publicly described pledge.",
+   "capital": {
+    "amount": 400000000,
+    "currency": "USD",
+    "kind": "pledged",
+    "as_of": "2025-02-10",
+    "source": "https://techcrunch.com/2025/02/10/google-backed-public-interest-ai-partnership-launches-with-400m-pledged-for-open-ecosystem-building/"
+   }
   },
   {
    "name": "AI Potluck",
@@ -33,10 +38,9 @@
    "name": "Public AI Foundation",
    "url": null,
    "relation": "foundation",
-   "since": null,
-   "note": "New foundation for the Public AI movement, formed in 2026.",
-   "capital": null,
-   "confirm": "Founding date, public name and whether it can be listed yet."
+   "since": "2026-12",
+   "note": "New foundation for the Public AI movement, formed in December 2026.",
+   "capital": null
   }
  ]
 }
