@@ -239,11 +239,11 @@
   {
    "key": "movement_capital",
    "pillar": "movement",
-   "metric": "Capital in the wider movement",
+   "metric": "Public funding behind public AI projects",
    "status": "Partial",
-   "source": "records/movement.json",
-   "have": "Current AI's public launch pledge. Other organisations listed without amounts.",
-   "next": "Confirm which figures to show and count each organisation's capital once. build.py does not read this file yet."
+   "source": "records/projects.json",
+   "have": "Publicly described amounts with sources for 8 projects, in their own currencies and years.",
+   "next": "Fill the rest, decide how to show mixed currencies and years, then have build.py read it."
   },
   {
    "key": "news_mentions",
