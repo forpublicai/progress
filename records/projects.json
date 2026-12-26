@@ -167,7 +167,9 @@
     "kind": "granted",
     "what": "Development phase, national budget and ERDF (approximate)",
     "as_of": "2026-06",
-    "source": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/document/case-study-alia"
+    "source": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/document/case-study-alia",
+    "compute": "2,048 GPUs for about 215 days on MareNostrum 5, for the 40B model",
+    "compute_source": "https://github.com/rioyokotalab/awesome-open-llms"
    },
    "confirm": "2026 releases."
   },
