@@ -1,5 +1,5 @@
 {
- "about": "Projects that are explicitly public AI, across the whole movement and not only the Public AI brand. One row per project, not per organisation. pillar is products, movement or idea, as on the /progress page. layer places a product in the stack: access, applications, compute, models, evals. brand is Public AI or unbranded. public_basis says what makes it public: government, partly government, public-private partnership, co-op, philanthropic, community, nonprofit, mixed or proposal. funding is only a publicly described amount with its source, in its own currency, from any year; it is null when there is none. Count funding once: AI Potluck's products carry none because Current AI's pledge already covers them. not_counted lists candidates we looked at and left out, with the reason.",
+ "about": "Projects that are explicitly public AI, across the whole movement and not only the Public AI brand. One row per project, not per organisation. pillar is products, movement or idea, as on the /progress page. layer places a product in the stack: access, applications, compute, models, evals. brand is Public AI or unbranded. public_basis says what makes it public: government, partly government, public-private partnership, co-op, philanthropic, community, nonprofit, mixed or proposal. funding is only a publicly described amount with its source; compute is public compute given in kind, as stated by the source (no cash value is invented for it); in its own currency, from any year; it is null when there is none. Count funding once: AI Potluck's products carry none because Current AI's pledge already covers them. not_counted lists candidates we looked at and left out, with the reason.",
  "rows": [
   {
    "name": "Public AI Inference Utility",
@@ -100,9 +100,11 @@
     "amount": 20000000,
     "currency": "CHF",
     "kind": "granted",
-    "what": "ETH Domain funding for the Swiss AI Initiative, plus over 10 million GPU hours on Alps",
+    "what": "ETH Domain funding for the Swiss AI Initiative, through 2028",
     "as_of": "2023-12",
-    "source": "https://ai.epfl.ch/research/swiss-ai-initiative"
+    "source": "https://ai.epfl.ch/research/swiss-ai-initiative",
+    "compute": "Over 10M GPU-hours a year on Alps (4,096 GH200), in kind from CSCS. The 70B production run alone used over 6M GPU-hours.",
+    "compute_source": "https://arxiv.org/pdf/2604.12973"
    },
    "confirm": null
   },
@@ -186,7 +188,9 @@
     "kind": "granted",
     "what": "Total budget, of which EUR 20.6M from the Digital Europe programme",
     "as_of": "2025-02-03",
-    "source": "https://digital-strategy.ec.europa.eu/en/news/pioneering-ai-project-awarded-opening-large-language-models-european-languages"
+    "source": "https://digital-strategy.ec.europa.eu/en/news/pioneering-ai-project-awarded-opening-large-language-models-european-languages",
+    "compute": "Over 10M GPU-hours of EuroHPC strategic access from Dec 2025, on LUMI, LEONARDO, JUPITER and MareNostrum 5",
+    "compute_source": "https://github.com/rioyokotalab/awesome-open-llms"
    },
    "confirm": "2026 releases."
   },
@@ -212,6 +216,29 @@
    "confirm": null
   },
   {
+   "name": "SOOFI",
+   "pillar": "products",
+   "layer": "models",
+   "host": "Consortium led by the KI Bundesverband, with Fraunhofer IAIS, Fraunhofer IIS, DFKI and universities",
+   "country": "Germany",
+   "url": null,
+   "brand": "unbranded",
+   "public_basis": "government",
+   "why_public": "German federally funded open model, built partly by the team behind Teuken.",
+   "in_2026": "Trained from Mar 2026 on up to 1,024 GPUs in Deutsche Telekom's Industrial AI Cloud, 27 trillion tokens.",
+   "funding": {
+    "amount": 20000000,
+    "currency": "EUR",
+    "kind": "granted",
+    "what": "German Federal Ministry for Economic Affairs and Energy, through Jul 2026, under the 8ra initiative",
+    "as_of": "2025-11-18",
+    "source": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2025/11/20251118-bundeswirtschaftsministerium-foerdert-aufbau-eines-europaeischen-ki-sprachmodells.html",
+    "compute": "About 130 DGX B200 systems on the Industrial AI Cloud",
+    "compute_source": "https://github.com/rioyokotalab/awesome-open-llms"
+   },
+   "confirm": "Josh recalls about EUR 115M in total, much of it compute. No public source found for that yet; the ministry states EUR 20M."
+  },
+  {
    "name": "EuroLLM",
    "pillar": "products",
    "layer": "models",
@@ -234,10 +261,9 @@
    "url": null,
    "brand": "unbranded",
    "public_basis": "community",
-   "why_public": "Volunteer-built Polish open model.",
+   "why_public": "Volunteer-built Polish open model, trained on public compute (PLGrid allocation at Cyfronet), with no cash grant.",
    "in_2026": null,
-   "funding": null,
-   "confirm": "Public compute or funding behind it."
+   "funding": null
   },
   {
    "name": "PLLuM",
@@ -250,8 +276,15 @@
    "public_basis": "government",
    "why_public": "Polish government-backed open models.",
    "in_2026": null,
-   "funding": null,
-   "confirm": "Funding figure and source."
+   "funding": {
+    "amount": 39500000,
+    "currency": "PLN",
+    "kind": "granted",
+    "what": "Polish Ministry of Digital Affairs, in three grants: 14.5M, 19M and 6M PLN",
+    "as_of": null,
+    "source": "https://github.com/rioyokotalab/awesome-open-llms"
+   },
+   "confirm": "Check against the ministry's own announcement."
   },
   {
    "name": "Swallow",
@@ -315,13 +348,20 @@
    "layer": "models",
    "host": "Alexandra Institute",
    "country": "Denmark",
-   "url": null,
+   "url": "https://foundationmodels.dk",
    "brand": "unbranded",
    "public_basis": "partly government",
    "why_public": "Danish open models.",
    "in_2026": null,
-   "funding": null,
-   "confirm": "Project name and funding."
+   "funding": {
+    "amount": 30700000,
+    "currency": "DKK",
+    "kind": "granted",
+    "what": "Danish Ministry of Digital Affairs",
+    "as_of": null,
+    "source": "https://github.com/rioyokotalab/awesome-open-llms"
+   },
+   "confirm": "Check against the ministry's own announcement."
   },
   {
    "name": "Marin",
@@ -332,7 +372,7 @@
    "url": "https://marin.community",
    "brand": "unbranded",
    "public_basis": "philanthropic",
-   "why_public": "Open lab that trains models fully in the open.",
+   "why_public": "Open lab that trains models fully in the open, funded by foundations, with donated compute.",
    "in_2026": "Started a larger training run in Sep 2026.",
    "funding": null,
    "confirm": "Funding and compute sources."
