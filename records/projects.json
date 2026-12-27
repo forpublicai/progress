@@ -602,7 +602,8 @@
     "as_of": "2025-02-10",
     "source": "https://techcrunch.com/2025/02/10/google-backed-public-interest-ai-partnership-launches-with-400m-pledged-for-open-ecosystem-building/"
    },
-   "confirm": null
+   "confirm": null,
+   "note_on_sources": "Current AI is not trying to ship its own model. It builds shared public-interest infrastructure with partners (AI Potluck, whose Alpha runs Apertus). Surveys that judge it by model releases, including awesome-open-llms, misread its goal."
   },
   {
    "name": "Public AI Model Builders call",
@@ -1820,7 +1821,7 @@
   {
    "name": "Current AI",
    "host": "Public-interest partnership launched at the Paris AI Action Summit",
-   "why": "Already counted under the movement pillar.",
+   "why": "Already counted under the movement pillar. Not a model builder: it does not aim to ship its own model.",
    "via": "https://github.com/rioyokotalab/awesome-open-llms"
   },
   {
